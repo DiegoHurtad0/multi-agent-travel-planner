@@ -1,0 +1,12 @@
+{
+  "scenarios": [
+    {
+      "starting_prompt": "Plan a 3-day trip to Paris. Include weather and top attractions.",
+      "conversation_plan": "Ask for an itinerary. Ask to adjust budget to low-cost. Ask for a packing list."
+    },
+    {
+      "starting_prompt": "I want a weekend trip to Mexico City focused on food and museums.",
+      "conversation_plan": "Ask for day-by-day plan, include neighborhoods and safety tips."
+    }
+  ]
+}

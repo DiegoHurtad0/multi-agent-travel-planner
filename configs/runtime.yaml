@@ -1,0 +1,27 @@
+app:
+  app_name: travel_planner_app
+  user_id: user
+  session_id: session
+
+artifacts:
+  output_root: outputs
+  max_preview_items: 12
+
+retrieval:
+  mode: local           # local | web
+  rag_backend: tfidf
+  top_k: 6
+  chunk_chars: 900
+  overlap_chars: 120
+
+planning:
+  days_default: 3
+  max_days: 10
+
+guardrails:
+  pii_redaction: true
+  forbid_auto_booking: true
+
+tools:
+  # mock endpoints are local (httpx.MockTransport) so this runs offline
+  enable_mock_services: true

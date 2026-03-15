@@ -1,0 +1,10 @@
+google-adk
+python-dotenv
+pydantic
+pyyaml
+httpx
+tenacity
+pandas
+scikit-learn
+matplotlib
+pytest

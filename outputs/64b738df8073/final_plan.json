@@ -1,0 +1,40 @@
+{
+  "destination": "Paris",
+  "days": 3,
+  "budget": "medium",
+  "interests": [
+    "museums",
+    "cafés"
+  ],
+  "weather_summary": "",
+  "lodging_recommendations": [],
+  "sightseeing_recommendations": [],
+  "logistics_tips": [],
+  "itinerary": [
+    {
+      "day": 1,
+      "morning": "Begin your Parisian adventure with a deep dive into art at the Louvre Museum. Afterward, enjoy a leisurely stroll through the Tuileries Garden, leading to the Place de la Concorde.",
+      "afternoon": "Explore the historic and charming Le Marais district, known for its unique boutiques and vibrant atmosphere.",
+      "evening": "Conclude your day by relaxing at a café in Le Marais.",
+      "notes": []
+    },
+    {
+      "day": 2,
+      "morning": "Immerse yourself in Impressionist and Post-Impressionist masterpieces at the Musée d'Orsay.",
+      "afternoon": "Soak in the classic Parisian ambiance with lunch at a renowned literary café in Saint-Germain-des-Prés. Spend the afternoon exploring the intellectual hub of the Latin Quarter, perhaps visiting the iconic Shakespeare and Company bookstore or the Panthéon.",
+      "evening": "Ascend to Montmartre to visit the Sacré-Cœur Basilica and wander through its artistic streets, finding a cozy café with a view.",
+      "notes": []
+    },
+    {
+      "day": 3,
+      "morning": "Dedicate your morning to modern and contemporary art at the Centre Pompidou, appreciating its striking architecture.",
+      "afternoon": "Enjoy lunch in the trendy Le Marais district, choosing from its diverse range of cafés and eateries. In the afternoon, relax in the elegant Place des Vosges, Paris's oldest planned square, and wander through the Marais's historic streets, browsing boutiques and galleries.",
+      "evening": "Conclude your trip with a final Parisian pastry and coffee at a stylish café.",
+      "notes": []
+    }
+  ],
+  "packing_list": [],
+  "disclaimers": [],
+  "artifacts_dir": "/Users/diego/Documents/adk-travel-planner-stafflevel/outputs/64b738df8073",
+  "config_hash": "86684008fbf6a7fefbf2023203c2158f74f87ffb9eddd0d2aa335aa330a8521d"
+}
